@@ -6,5 +6,5 @@ We encourage you particularly to contribute to the following pages:
 
 - [Success Stories](./SuccessStories)
 - [Hints and tricks](./HintsAndTricks)
-- [Compilation Hints](/.CompilationHints)
+- [Compilation Hints](./CompilationHints)
 - [Papers related to Ipopt](./IpoptPapers)

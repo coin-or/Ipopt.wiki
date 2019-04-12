@@ -84,7 +84,7 @@ UPDATE: The following instructions I've tested using the latest MinGW. This come
 In my case I got some errors during compilation. It seems that the configure script is adding a few extra spaces when specifying library paths. If you see these errors, please download the attached ipoptquickfix.sh script and execute it in your build folder.
 
 * Download [MinGW](http://www.mingw.org/) and install (make sure you also install gfortran)
-* Download [Ipopt tarball](http://www.coin-or.org/download/source/Ipopt/) and follow the [instructions to get Thirdparty](http://www.coin-or.org/Ipopt/documentation/node14.html) software
+* Download [Ipopt tarball](http://www.coin-or.org/download/source/Ipopt/) and follow the instructions to get Thirdparty software
 * Configure, compile and install Ipopt. If you get errors during compilation that are related to library paths you may need to download the attached ipoptquickfix.sh script and execute it in your build folder. In my case I created a build directory inside the Ipopt folder. Thus I configured the build using
    a. $../configure -C --enable-doscompile --disable-shared –enable-static _You may need to change this if you want the Matlab inteface. See below._
    b. Build (if you have multiple cores you can speed this up adding the flag -j#cores, eg make -j2 for two cores)
@@ -197,7 +197,7 @@ by Rodrigo Lopez-Negrete (rln`@`cmu.edu) Apr. 20, 2010
    b. $ cp /mingw/lib/libstdc++.la /mingw/lib/libstdc++.la.orig
  * Copy libstdc++.* to /mingw/lib
    a. $ cp /mingw/lib/gcc/mingw32/4.3.2/libstdc++* /mingw/lib/
- * Download [Ipopt tarball](http://www.coin-or.org/download/source/Ipopt/) and follow the [instructions to get Thirdparty](http://www.coin-or.org/Ipopt/documentation/node14.html) software, and to compile it.
+ * Download [Ipopt tarball](http://www.coin-or.org/download/source/Ipopt/) and follow the instructions to get Thirdparty software, and to compile it.
  * In my case I created a build directory inside the Ipopt folder. Thus I configured the build using
    a. $ ../configure -C --enable-doscompile --disable-shared --enable-static
  * Build (if you have multiple cores you can speed this up adding the flag -j#cores, eg make -j2 for two cores)

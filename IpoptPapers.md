@@ -24,6 +24,10 @@ If you used Ipopt in your work or research, we would love to hear from you.  Ple
 
 ## Applications
 
+### 2019
+
+- Ferro, N.; Micheletti, S.; and Perotto, S., *POD-assisted strategies for structural topology optimization*, Computers & Mathematics with Applications, Volume 77, Issue 10, 2019, Pages 2804-2820, https://doi.org/10.1016/j.camwa.2019.01.010.
+
 ### 2018
 
 - Winkler, A. W; Bellicoso, D. C; Hutter, M.; and Buchli, J., *Gait and Trajectory Optimization for Legged Systems through Phase-based End-Effector Parameterization*, IEEE Robotics and Automation Letters (RA-L), 2018, DOI: [10.1109/LRA.2018.2798285](http://dx.doi.org/10.1109/LRA.2018.2798285).

@@ -28,10 +28,16 @@ If you used Ipopt in your work or research, we would love to hear from you.  Ple
 
 - Ferro, N.; Micheletti, S.; and Perotto, S., *POD-assisted strategies for structural topology optimization*, Computers & Mathematics with Applications, Volume 77, Issue 10, 2019, Pages 2804-2820, https://doi.org/10.1016/j.camwa.2019.01.010.
 
+- S. Micheletti, S. Perotto, and L. Soli, *Topology optimization driven by anisotropic mesh adaptation: Towards a free-form design*, Computers & Structures, Volume 214, 2019, Pages 60-72, https://doi.org/10.1016/j.compstruc.2019.01.005
+
 ### 2018
 
 - Winkler, A. W; Bellicoso, D. C; Hutter, M.; and Buchli, J., *Gait and Trajectory Optimization for Legged Systems through Phase-based End-Effector Parameterization*, IEEE Robotics and Automation Letters (RA-L), 2018, DOI: [10.1109/LRA.2018.2798285](http://dx.doi.org/10.1109/LRA.2018.2798285).
 
+- S. Micheletti, S. Perotto, and M. Signorini, *Anisotropic mesh adaptation for the generalized Ambrosio–Tortorelli functional with application to brittle fracture*, Computers & Mathematics with Applications, Volume 75, Issue 6,
+2018, Pages 2134-2152, https://doi.org/10.1016/j.camwa.2017.08.009
+
+- N. Ferro, S. Micheletti, and S. Perotto, *Anisotropic mesh adaptation for crack propagation induced by a thermal shock in 2D*, Computer Methods in Applied Mechanics and Engineering, Volume 331, 2018, Pages 138-158, https://doi.org/10.1016/j.cma.2017.11.024
 
 ### 2017
 

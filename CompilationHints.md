@@ -258,3 +258,13 @@ Download binaries suitable for your platform, unpack the compressed Ipopt binary
 To use the C# interface in your own code, simply copy the files _Ipopt*.cs_ to your class library. (Potentially, you may need to edit the references to _Ipopt39_.)
 
 To demonstrate how the C# Ipopt interface can be applied, the source code from the _Github_ project page contains a few examples. There are also batch scripts for building a class library and applications from the Visual Studio and Mono command prompts. For additional information on how to use _csipopt_, consult the _csipopt wiki_: [https://github.com/cureos/csipopt/wiki]
+
+# ThirdParty get-scripts
+
+If you are having firewall issues with `wget`, try opening the
+`get.<library>` scripts and replace the line `wgetcmd=wget` with
+`wgetcmd="wget --passive-ftp"`.
+
+If you are getting permissions errors from `tar`, try opening the
+`get.<library>` scripts and replace any instances of `tar xf` with
+`tar --no-same-owner -xf`.

@@ -1,6 +1,6 @@
-# Compilation Hints
+# NOTE: This page hasn't been revised and updated for a while. Many of the instruction only apply to Ipopt 3.12 or earlier.
 
-**NOTE** This page hasn't been revised and updated for a while.
+# Compilation Hints
 
 Here we collect tips and tricks for compiling Ipopt.
 We invite everybody to add to this page, particularly when you found a workaround for a difficult setting (if you don't mind, it would be nice if you could leave contact information in case someone has problems with your suggestions).
